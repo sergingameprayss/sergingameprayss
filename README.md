@@ -1,7 +1,7 @@
 ## Hello there 👋
 
-- 📘 I’m currently in the fourth period of computer science at UFPR
-- 🧑‍💻 I’m currently learning python, compilers and object oriented programming
+- 📘 I’m currently in the fifth period of computer science at UFPR
+- 🧑‍💻 I’m currently learning about security, networks and operating systems
 - 💬 Ask me about linux distros, especially archlinux
 - 📫 How to reach me: send me a email in sergio.sivonei@hotmail.com
 - 🤖 Fun fact: i love cyberpunk,
